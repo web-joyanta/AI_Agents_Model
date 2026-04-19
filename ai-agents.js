@@ -10,7 +10,7 @@ async function main() {
     const completion = await openai.chat.completions.create({
         model: "openai/gpt-oss-120b:free",
         messages: [
-            { role: "user", content: "web developer best top sklls?" }
+            { role: "user", content: "web developer best top skills?" }
         ],
     })
 
