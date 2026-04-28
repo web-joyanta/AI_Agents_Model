@@ -6,21 +6,7 @@ const openai = new OpenAI({
     apiKey: process.env.OPENROUTER_API_KEY,
 })
 
-// async function main() {
-//     const completion = await openai.chat.completions.create({
-//         model: "openai/gpt-oss-120b:free",
-//         messages: [
-//             { role: "user", content: "how old are you?" }
-//         ],
-//     })
-
-//     console.log(completion.choices[0].message.content)
-// }
-// main();
-
-const analyzeGoal = async () => {
-    const goalText = "learn python";
-    const durationDays = "7";
+const analyzeGoal = async (goalText, durationDays) => {
 
     const prompt = `User wants to ${goalText} within ${durationDays} days.
     create a structured learning/execution plan with:
@@ -42,16 +28,26 @@ const analyzeGoal = async () => {
 
     try {
         const completion = await openai.chat.completions.create({
-            model: "openai/gpt-oss-120b:free",
+            model: "gpt-4o-mini",
             messages: [
+                {
+                    role: "system",
+                    content: "You are an expert personal productivity coach an learning specialist. Create actionable, structure plans."
+                },
                 { role: "user", content: prompt }
             ],
+            temperature: 0.7
         })
 
         console.log(completion.choices[0].message.content)
+        const content = completion.choices[0].message.content;
+        const jsonMatch = content.match(/\{[\s\S]*}/);
+        return JSON.parse(jsonMatch)
     } catch (err) {
         console.error(err)
     }
 }
 
-analyzeGoal();
+module.exports = {
+    analyzeGoal
+}

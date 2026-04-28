@@ -1,61 +1,61 @@
 ```json
 {
   "milestones": [
-    "Day 1 – Set up environment & understand Python basics (syntax, variables, data types)",
-    "Day 2 – Control flow & data structures (if/else, loops, lists, tuples, dictionaries, sets)",
-    "Day 3 – Functions, modules & basic debugging techniques",
-    "Day 4 – Working with files, exceptions, and virtual environments",
-    "Day 5 – Introduction to popular libraries (requests, pandas, matplotlib) and simple projects",
-    "Day 6 – Build a complete mini‑project (e.g., a command‑line todo app or data‑analysis script)",
-    "Day 7 – Review, test knowledge with quizzes, and plan next learning steps"
+    "Understand Python basics and syntax",
+    "Learn data structures and control flow",
+    "Implement functions and modules",
+    "Work on file handling and exception management",
+    "Explore object-oriented programming (OOP)",
+    "Build a small project using learned concepts",
+    "Review and refine skills with additional resources"
   ],
   "dailyTasks": [
     {
       "day": 1,
-      "title": "Environment & Hello World",
-      "description": "Install Python 3.x, set up VS Code or PyCharm, write your first `print('Hello, World!')` program, explore REPL, and learn about basic data types and operators."
+      "title": "Introduction to Python",
+      "description": "Set up Python environment, understand basic syntax, variables, and data types."
     },
     {
       "day": 2,
-      "title": "Control Flow & Collections",
-      "description": "Practice `if/elif/else`, `for` and `while` loops, list comprehensions, and manipulate lists, tuples, dictionaries, and sets using real‑world examples."
+      "title": "Control Flow",
+      "description": "Learn about conditional statements (if, else, elif) and loops (for, while)."
     },
     {
       "day": 3,
-      "title": "Functions & Modules",
-      "description": "Define functions with parameters, return values, default arguments, and docstrings. Learn how to import standard modules (`math`, `random`) and create your own module file."
+      "title": "Data Structures",
+      "description": "Explore lists, tuples, sets, and dictionaries; learn to manipulate them."
     },
     {
       "day": 4,
-      "title": "Files & Error Handling",
-      "description": "Read/write text and CSV files with `open` and `csv` module, handle exceptions using `try/except/else/finally`, and introduce virtual environments (`venv`)."
+      "title": "Functions and Modules",
+      "description": "Understand how to define and call functions, and learn about importing modules."
     },
     {
       "day": 5,
-      "title": "Third‑Party Libraries",
-      "description": "Install packages via `pip`. Quick tutorials on `requests` (HTTP), `pandas` (data frames) and `matplotlib` (plotting). Build a tiny script that fetches JSON data and visualizes it."
+      "title": "File Handling and Exceptions",
+      "description": "Learn how to read/write files and handle exceptions gracefully using try/except."
     },
     {
       "day": 6,
-      "title": "Mini‑Project Development",
-      "description": "Combine everything: design, code, and test a small end‑to‑end project (e.g., a CLI todo manager or a weather‑data analyzer). Emphasize clean code, functions, and file I/O."
+      "title": "Object-Oriented Programming",
+      "description": "Study classes and objects, inheritance, and encapsulation in Python."
     },
     {
       "day": 7,
-      "title": "Review & Future Planning",
-      "description": "Run a 30‑question quiz, review code via a peer or online linter, document what you’ve learned, and outline a 30‑day follow‑up plan (web‑dev, data‑science, automation, etc.)."
+      "title": "Build a Small Project",
+      "description": "Create a simple project (e.g., a calculator or a to-do list app) to apply all learned concepts."
     }
   ],
   "successMetrics": [
-    "Complete all daily coding exercises and achieve >90 % correctness on the built‑in quizzes.",
-    "Successfully run the mini‑project without runtime errors and push the code to a GitHub repository.",
-    "Demonstrate understanding by explaining at least three core concepts (e.g., list comprehensions, exception handling, virtual environments) to a peer or in a short video."
+    "Completion of daily tasks",
+    "Ability to explain key concepts",
+    "Functionality of the final project"
   ],
   "challenges": [
-    "Syntax fatigue – spending too much time on tiny errors that break the program.",
-    "Over‑loading on theory without hands‑on coding, leading to low retention.",
-    "Time management – fitting 2–3 hours of focused practice into each day."
+    "Time management and maintaining focus",
+    "Understanding complex concepts (like OOP)",
+    "Debugging and troubleshooting code errors"
   ],
-  "motivationalApproach": "Treat each day as a \"mission\" in a game: earn points for every completed task, unlock a badge when the daily quiz passes, and celebrate the final badge when the mini‑project is pushed to GitHub. Pair up with a study buddy for brief daily stand‑ups, share progress on a public board, and remind yourself that every line of code brings you closer to building real tools that can solve your own problems. Remember, consistency beats intensity – 30 minutes of focused coding daily compounds into fluency far quicker than occasional marathon sessions."
+  "motivationalApproach": "Set daily goals and reward yourself with breaks or small treats after completing each day's tasks. Visualize the end result of being proficient in Python and how it can enhance your career or personal projects."
 }
 ```
